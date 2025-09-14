@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+    <p>Hello from {{ title }}</p>
+    <a href="{% url 'app-1' %}">App-1</a>
+    <a href="{% url 'app-3' %}">App-3</a>
+{% endblock content %}
